@@ -66,9 +66,10 @@ The factory produces **38 cable products across five product families**, includi
 - Farah Ashraf Mahmoud
 - Reem Ragab Mahmoud
 - Ayman Ahmed Shawky
+- Mohamed Zakaria Youssef
 - Michael Mark Gergis
 - Mohamed Essmat Mohamed
-- Mohamed Zakaria Youssef
+
 
 ## 🎓 Project Information
 
