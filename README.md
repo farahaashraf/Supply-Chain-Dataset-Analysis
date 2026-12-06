@@ -11,6 +11,8 @@ The factory kept five years of operational data in **13 separate files**. We cle
 
 The goal is to identify operational inefficiencies, monitor key performance indicators (KPIs), and provide actionable insights to improve inventory management, production efficiency, supplier performance, and delivery operations.
 
+<img width="1389" height="781" alt="Overview" src="https://github.com/user-attachments/assets/2bc18371-2b70-4d8a-a8f2-f18fa0a473b3" />
+
 ## 🏁 Key Results
 
 | Area | Result |
