@@ -227,5 +227,5 @@ Each page has slicers and buttons (year, domestic or export, customer segment) t
 **Dashboard Tool:** Microsoft Power BI
 
 ---
-
+drive link : https://drive.google.com/drive/folders/1KCFPLQCILuRoRvBD4xCLczkCc9lB7lTD?usp=sharing
 *This project is developed as part of the DEPI Data Analysis training program to apply data cleaning, modeling, analytical thinking, and business intelligence skills to a realistic manufacturing supply chain scenario.*
