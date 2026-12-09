@@ -11,7 +11,8 @@ The factory kept five years of operational data in **13 separate files**. We cle
 
 The goal is to identify operational inefficiencies, monitor key performance indicators (KPIs), and provide actionable insights to improve inventory management, production efficiency, supplier performance, and delivery operations.
 
-<img width="1389" height="781" alt="Overview" src="https://github.com/user-attachments/assets/2bc18371-2b70-4d8a-a8f2-f18fa0a473b3" />
+<img width="1672" height="941" alt="Cable Factory Supply Chain Dashboard (2)" src="https://github.com/user-attachments/assets/7847fef4-aa3b-4fd0-9a3f-31c55bc92c7a" />
+
 
 ## 🏁 Key Results
 
@@ -137,14 +138,8 @@ Revenue measures count **confirmed orders only**. On-time delivery is the share 
 
 Each page has slicers and buttons (year, domestic or export, customer segment) that filter the whole page.
 
-<!-- Add your dashboard screenshots to an images/ folder and uncomment the lines below. -->
-<!--
-![Executive Overview](images/01_overview.png)
-![Sales & Customers](images/02_sales.png)
-![Production & Quality](images/03_production.png)
-![Logistics & Export](images/04_logistics.png)
-![Procurement & Inventory](images/05_procurement.png)
--->
+<img width="1389" height="781" alt="Overview" src="https://github.com/user-attachments/assets/2bc18371-2b70-4d8a-a8f2-f18fa0a473b3" />
+
 
 ## 💡 Key Insights
 
